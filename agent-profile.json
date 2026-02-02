@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+
+  "agent": {
+    "id": "com.example.agentic-commerce-demo",
+    "name": "Agentic Commerce Demo Agent",
+    "description": "An AI-powered shopping agent that helps users discover products, build carts, negotiate checkout, and complete purchases across supported commerce platforms.",
+    "version": "0.1.0",
+
+    "developer": {
+      "name": "Agentic Commerce Demo",
+      "website": "https://example.com"
+    }
+  },
+
+  "capabilities": {
+    "catalog": {
+      "search": true,
+      "lookup": true
+    },
+
+    "checkout": {
+      "create": true,
+      "update": true,
+      "complete": true
+    },
+
+    "orders": {
+      "track": true
+    }
+  },
+
+  "interaction_model": {
+    "type": "conversational",
+    "ui_surface": "chat",
+    "handoff_supported": true
+  },
+
+  "security": {
+    "data_handling": {
+      "stores_payment_details": false,
+      "stores_personal_data": false
+    }
+  },
+
+  "contact": {
+    "email": "support@example.com"
+  }
+}
